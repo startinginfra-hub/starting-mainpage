@@ -4,6 +4,7 @@ import { Check } from "lucide-react"
 import { IntroReveal } from "@/app/intro/components/intro-reveal"
 import { ProcessContractVis } from "@/app/intro/components/process/process-contract-vis"
 import { ProcessFunnelPreview } from "@/app/intro/components/process/process-funnel-preview"
+import { ALLIANCE_FEE_RATE, formatRatePercent } from "@/lib/alliance/alliance-fee"
 import { cn } from "@/lib/utils"
 import { AllianceSection, AllianceSectionHeading } from "../alliance-section"
 import { InvoicePanel } from "../persona/screens/persona-payment-screen"
@@ -52,7 +53,7 @@ const PROCESS_STEPS = [
     title: "입사 후 결제",
     body: (
       <>
-        입사가 확정되면 <strong className={strongCls}>계약 연봉의 20%</strong>를 결제해요.
+        입사가 확정되면 <strong className={strongCls}>계약 연봉의 {formatRatePercent(ALLIANCE_FEE_RATE)}</strong>를 결제해요.
       </>
     ),
     vis: "payment",

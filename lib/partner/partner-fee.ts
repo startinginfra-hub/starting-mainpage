@@ -1,5 +1,5 @@
 /** 스타팅 얼라이언스 공고 수수료율 — app.starting.kr의 `STARTING_ALLIANCE_FEE_RATE`와 같은 값이어야 한다 */
-export const STARTING_ALLIANCE_FEE_RATE = 0.2
+export const STARTING_ALLIANCE_FEE_RATE = 0.14
 
 /** 얼라이언스 수수료 중 파트너 배분 비율 */
 export const PARTNER_FEE_SHARE_RATE = 0.5

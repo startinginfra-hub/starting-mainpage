@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { ChannelTalkInquiryLink } from "@/app/components/app-shell/channel-talk-inquiry-link"
+import { ALLIANCE_FEE_RATE, formatRatePercent } from "@/lib/alliance/alliance-fee"
 import { APP_LOGIN_PATH, buildAppUrl } from "@/lib/intro/intro-tokens"
 import { cn } from "@/lib/utils"
 import { AlliancePersonaDemo } from "./alliance-persona-section"
@@ -24,7 +25,7 @@ export function AllianceHeroSection() {
           </h1>
 
           <p className="intro-hero-text-in intro-hero-text-in-delay-2 mt-6 max-w-[620px] text-base leading-relaxed text-white/60 md:text-lg">
-            계약 연봉의 20% 정찰제
+            계약 연봉의 {formatRatePercent(ALLIANCE_FEE_RATE)} 정찰제
           </p>
 
           <div className="intro-hero-cta intro-hero-text-in intro-hero-text-in-delay-3">

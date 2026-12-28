@@ -1,7 +1,7 @@
 import { extractSalaryDigits } from "@/lib/intro/hiring-cost-calculator"
 
 /** 연봉 구간과 관계없이 적용되는 단일 요율 */
-export const ALLIANCE_FEE_RATE = 0.2
+export const ALLIANCE_FEE_RATE = 0.14
 export const ALLIANCE_MAX_SALARY_MANWON = 100000
 export const ALLIANCE_DEFAULT_SALARY_MANWON = 5000
 
@@ -17,7 +17,7 @@ export function calculateAllianceFee(salaryManwon: number): AllianceFeeResult {
     eligible: true,
     salaryManwon,
     rate: ALLIANCE_FEE_RATE,
-    feeManwon: Math.round(salaryManwon * ALLIANCE_FEE_RATE),
+    feeManwon: Math.floor(salaryManwon * ALLIANCE_FEE_RATE),
   }
 }
 

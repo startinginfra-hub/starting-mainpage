@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { useState } from "react"
 import { Plus } from "lucide-react"
+import { ALLIANCE_FEE_RATE, formatRatePercent } from "@/lib/alliance/alliance-fee"
 import { cn } from "@/lib/utils"
 import { AllianceSection, AllianceSectionHeading } from "../alliance-section"
 
@@ -13,7 +14,7 @@ const FAQ_ITEMS = [
   },
   {
     question: "수수료는 어떻게 책정되나요?",
-    answer: "연봉 구간 관계없이 정찰제 20%가 적용돼요.",
+    answer: `연봉 구간 관계없이 정찰제 ${formatRatePercent(ALLIANCE_FEE_RATE)}가 적용돼요.`,
   },
   {
     question: "언제 결제하나요?",
