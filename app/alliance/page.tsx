@@ -14,6 +14,10 @@ export const metadata: Metadata = {
     "다수의 헤드헌터가 함께 찾는 정찰제 헤드헌팅. AI 정밀 필터링과 전담 헤드헌터가 검증한 인재만 추천해요.",
   alternates: { canonical: "/alliance" },
   openGraph: {
+    type: "website",
+    locale: "ko_KR",
+    siteName: "스타팅",
+    images: [{ url: "/uploads/og-image.png", width: 2400, height: 1260 }],
     title: "스타팅 얼라이언스",
     description: "다수의 헤드헌터가 함께 찾는 정찰제 헤드헌팅",
     url: "https://starting.kr/alliance",
